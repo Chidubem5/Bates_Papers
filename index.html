@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chidubem Umeh — Bates College Research</title>
+<meta name="description" content="Astrophysics research from Bates College: senior thesis, first-author-adjacent journal article, and AAS conference abstract." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg:           #f7f7f9;
+    --bg-card:      #ffffff;
+    --bg-card-hover:#f0ebff;
+    --text:         #161616;
+    --text-2:       #3d3d3d;
+    --text-muted:   #737373;
+    --accent:       #7c3aed;
+    --accent-dim:   #ede9fe;
+    --accent-2:     #0f62fe;
+    --border:       #e4e4e7;
+    --shadow:       0 2px 12px rgba(0,0,0,.07);
+    --shadow-lg:    0 8px 32px rgba(0,0,0,.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:           #0a0a0a;
+      --bg-card:      #1a1a1a;
+      --bg-card-hover:#26193d;
+      --text:         #f4f4f4;
+      --text-2:       #d4d4d4;
+      --text-muted:   #8d8d8d;
+      --accent:       #a78bfa;
+      --accent-dim:   #1e133a;
+      --accent-2:     #33b1ff;
+      --border:       #2a2a2a;
+      --shadow:       0 2px 12px rgba(0,0,0,.35);
+      --shadow-lg:    0 8px 32px rgba(0,0,0,.5);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 64px 24px 80px;
+  }
+  header { margin-bottom: 40px; }
+  h1 {
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+    font-weight: 800;
+    margin: 0 0 12px;
+    letter-spacing: -0.02em;
+  }
+  header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    max-width: 640px;
+    margin: 0;
+  }
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-bottom: 28px;
+    transition: color .15s ease;
+  }
+  .back-link:hover { color: var(--accent); }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: var(--shadow);
+    transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+    background: var(--bg-card-hover);
+  }
+  .card .tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-dim);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    width: fit-content;
+  }
+  .card h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .card p {
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-2);
+    margin: 0 0 18px;
+    flex-grow: 1;
+  }
+  .card .cta {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--accent-2);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+  footer a { color: var(--accent-2); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back-link" href="https://chidu.dev">&larr; chidu.dev</a>
+  <header>
+    <h1>Bates College Research</h1>
+    <p>Astrophysics research completed at Bates College, studying stellar mass, star formation rate, and gas outflow velocity in large samples of galaxies. Three publications below.</p>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="https://chidu.dev/cumeh_thesis.pdf" target="_blank" rel="noopener">
+      <span class="tag">Senior Thesis</span>
+      <h2>Exploring the Relationship between Stellar Mass, Star Formation Rate, and Gas Outflow Velocity in a Large Sample of Galaxies</h2>
+      <p>Bates College senior thesis. Built the Python/Astropy pipeline processing ~300,000 eBOSS galaxy spectra to characterize dust-corrected star formation rates.</p>
+      <span class="cta">Read the thesis (PDF) &rarr;</span>
+    </a>
+
+    <a class="card" href="https://iopscience.iop.org/article/10.3847/1538-4357/abe935" target="_blank" rel="noopener noreferrer">
+      <span class="tag">Journal Article</span>
+      <h2>Compact Starburst Galaxies with Fast Outflows: Central Escape Velocities and Stellar Mass Surface Densities from Multi-band Hubble Space Telescope Imaging</h2>
+      <p>Diamond-Stanic et al. (incl. C. Umeh) &mdash; <em>Astrophysical Journal</em>, 912, 11. Contributed Python data processing and scientific visualizations for HST imaging analysis.</p>
+      <span class="cta">Read on IOPscience &rarr;</span>
+    </a>
+
+    <a class="card" href="https://ui.adsabs.harvard.edu/abs/2020AAS...23511105B/abstract" target="_blank" rel="noopener noreferrer">
+      <span class="tag">Conference Abstract</span>
+      <h2>Compact Starburst Galaxies with Fast Outflows: Constraints on Recent Star Formation and Outflow Properties from Optical Spectroscopy and Multi-Wavelength Photometry</h2>
+      <p>Bradna et al. (incl. C. Umeh) &mdash; American Astronomical Society Meeting #235, ID 111.05. Bulletin of the AAS, Vol. 52, No. 1.</p>
+      <span class="cta">View on ADS &rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    Research conducted at <strong>Bates College</strong>. See <a href="https://chidu.dev">chidu.dev</a> for full publication descriptions and background.
+  </footer>
+</main>
+</body>
+</html>
